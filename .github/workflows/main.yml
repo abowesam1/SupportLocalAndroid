@@ -13,7 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract ZIP
-        run: unzip -o SupportLocalAndroid_RemoteBuild.zip -d .
+        run: unzip -o SupportLocalAndroid_ExcelManualUpdate_v1.2.zip -d .
 
       - name: Install Java
         uses: actions/setup-java@v4
