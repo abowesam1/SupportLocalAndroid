@@ -17,7 +17,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -o SupportLocalAndroid_SearchFixed.zip -d .
+          unzip -o SupportLocalAndroid_ExcelManualUpdate_v1.2.zip -d .
 
       - name: Setup Java
         uses: actions/setup-java@v4
